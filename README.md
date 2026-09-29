@@ -1,16 +1,62 @@
-# React + Vite
+# 🎬 PMG Cinema — Cinematic Tech. Vintage Soul.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**React · Vite · Bootstrap · TMDB**
 
-Currently, two official plugins are available:
+A cinema discovery frontend that combines movie browsing with an interactive seat selection demo.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+<p align="center"><img src="src/assets/popcorning.gif" alt="PMG cinema popcorn animation" width="180"></p>
 
-## React Compiler
+## 🍿 Feature reel
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Browse now showing, coming soon, Arabic movies, and popular hits.
+- Movie posters, overview text, ratings, and genre details from TMDB.
+- Interactive seat selection and a ticket price summary.
+- Cinema branding, a loading screen, and reusable navigation.
 
-## Expanding the ESLint configuration
+## 🚀 Getting started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Use Node.js 22.12 or later and npm.
+
+```bash
+git clone https://github.com/Marcomagdy908/PMG-v2.git
+cd PMG-v2
+npm install
+npm run dev
+```
+
+Open the local URL printed by Vite. To create and inspect a production build:
+
+```bash
+npm run build
+npm run preview
+```
+
+## ⚙️ Movie data
+
+Movie pages use Axios to request TMDB data. The current implementation places API configuration directly in the movie page source files. Configure your own TMDB access there when adapting the project; there is no environment-variable integration for it yet.
+
+## 🗂️ Project map
+
+| Path | Purpose |
+| --- | --- |
+| `src/pages/` | Movie categories, login UI, and booking page |
+| `src/components/SeatSelection.jsx` | Seat selection interface |
+| `src/components/Layout.jsx` | Shared page layout |
+| `src/css/` | Cinema theme and responsive styles |
+| `src/assets/` | Logos, social icons, and animations |
+
+## 📝 Demo scope
+
+The login page is a UI demonstration. Booking confirmation displays an alert; it does not process payments or persist reservations on a backend.
+
+## 🧪 Checks
+
+```bash
+npm run lint
+npm run build
+```
+
+
+---
+
+[Marco Magdy](https://github.com/Marcomagdy908) · [More projects](https://github.com/Marcomagdy908?tab=repositories)
